@@ -1,0 +1,132 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/9452singhkhushi/Business-Analytics-Sem2-/blob/main/BA%20Class1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 8,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "dsovDm0SPOuw",
+        "outputId": "00e9af67-1154-4b5f-c38e-9344dfece148"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "**Financial Management** is the strategic practice of planning, organizing, directing, and controlling the financial activities of an organization. It involves applying general management principles to the financial resources of an enterprise to achieve its business goals.\n",
+            "\n",
+            "In simple terms, financial management is about **how a company gets its money, how it spends its money, and how it manages its risks** to maximize profit and ensure long-term stability.\n",
+            "\n",
+            "---\n",
+            "\n",
+            "### The Core Objectives of Financial Management\n",
+            "\n",
+            "Financial management generally aims to achieve two primary goals:\n",
+            "\n",
+            "1. **Profit Maximization:** Ensuring the business generates maximum revenue while keeping costs as low as possible (often a short-term focus).\n",
+            "2. **Wealth Maximization:** Increasing the overall market value of the company and its shares (a long-term focus that considers risk, sustainability, and time value of money).\n",
+            "\n",
+            "Other important goals include:\n",
+            "* **Ensuring Liquidity:** Maintaining enough cash flow to pay bills, suppliers, and employee salaries on time.\n",
+            "* **Capital Efficiency:** Ensuring money isn't lying idle and is invested productively.\n",
+            "* **Financial Safety:** Minimizing financial risk and preparing for unexpected economic downturns.\n",
+            "\n",
+            "---\n",
+            "\n",
+            "### The 4 Major Financial Decisions\n",
+            "\n",
+            "Financial managers are primarily responsible for making four key types of decisions:\n",
+            "\n",
+            "#### 1. Investment Decisions (Capital Budgeting)\n",
+            "Deciding where to spend the company’s capital to generate future returns. \n",
+            "* *Example:* Should the company buy a new machine, build a new factory, or invest in research and development?\n",
+            "\n",
+            "#### 2. Financing Decisions (Capital Structure)\n",
+            "Determining how the company will raise the money needed for its investments. \n",
+            "* *Debt vs. Equity:* Should the company borrow money (take out bank loans, issue bonds) or sell ownership shares (issue stock)? \n",
+            "\n",
+            "#### 3. Dividend Decisions\n",
+            "Deciding what to do with the company's profits at the end of a financial period.\n",
+            "* *Reinvestment vs. Payout:* Should profits be kept within the company to fund future growth (retained earnings), or distributed to shareholders as dividends?\n",
+            "\n",
+            "#### 4. Working Capital Management\n",
+            "Managing the day-to-day finances of the company.\n",
+            "* *Example:* Managing short-term assets (cash, inventory) and short-term liabilities (bills, debts due soon) to ensure smooth operations.\n",
+            "\n",
+            "---\n",
+            "\n",
+            "### Key Scope / Functions of a Financial Manager\n",
+            "\n",
+            "To carry out these decisions, financial management involves several daily and long-term tasks:\n",
+            "\n",
+            "* **Financial Planning & Forecasting:** Estimating how much money the business will need in the future.\n",
+            "* **Risk Management:** Identifying financial risks (e.g., interest rate changes, currency fluctuations) and taking steps to protect the company.\n",
+            "* **Cost Control:** Monitoring expenses to prevent overspending and inefficiency.\n",
+            "* **Financial Reporting:** Creating balance sheets, income statements, and cash flow statements for tax purposes, investors, and regulatory bodies.\n",
+            "\n",
+            "---\n",
+            "\n",
+            "### Why is Financial Management Important?\n",
+            "\n",
+            "* **Prevents Insolvency:** Keeps businesses from running out of cash and going bankrupt.\n",
+            "* **Drives Growth:** Ensures that capital is available when the business wants to expand.\n",
+            "* **Attracts Investors:** Good financial management builds trust with banks, venture capitalists, and stock market investors.\n",
+            "* **Improves Decision-Making:** Gives leaders clear data on what the company can afford.\n",
+            "\n",
+            "---\n",
+            "\n",
+            "### Note: Corporate vs. Personal Financial Management\n",
+            "While financial management usually refers to **businesses and corporations**, the same core concepts apply to **Personal Financial Management** (budgeting, saving, investing, and managing debt for an individual or household).\n"
+          ]
+        }
+      ],
+      "source": [
+        "# 1. Install the official Google GenAI SDK\n",
+        "!pip install -q -U google-genai\n",
+        "\n",
+        "# 2. Retrieve your API key from Colab Secrets\n",
+        "from google.colab import userdata\n",
+        "from google import genai\n",
+        "\n",
+        "api_key = userdata.get('GEMINI_API_KEY')\n",
+        "\n",
+        "# 3. Initialize the client and test a prompt\n",
+        "client = genai.Client(api_key=api_key)\n",
+        "response = client.models.generate_content(\n",
+        "    model=\"gemini-3.5-flash\",\n",
+        "    contents=\"What is Financial Management.\"\n",
+        ")\n",
+        "\n",
+        "print(response.text)"
+      ]
+    }
+  ],
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPrTt5bLjU5FSNLQ10uJeVF",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "display_name": "Python 3",
+      "name": "python3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 0
+}
